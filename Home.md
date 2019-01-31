@@ -1,13 +1,36 @@
+# Gathering Pertaining Information
+## Need Statement: Gesture Controlled Robotics
+![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)               Fig 1 Gesture Controlled Robotics[2]
+--------------------------
+1.We searched through internet,YouTube videos and other online sites.
+#####
+3.Referred Websites are:
+* YouTube
+* https://skyfilabs.com/workshops/gesture-based-robotics
+* https://electronicshub.org/arduino-based-gesture-control-computer/
+* https://elprocus.com/accelerometer-based-gesture-control-robot/
+* https://researchgate.net>publication
+* https://forums.adafruit.com
+* https://create.arduino.cc/projecthub/mayooghgirish
+#####
+4.The components used in gesture controlled robotics are:
+### 
+* Arduino kit
+Components for Transmitter Section[1]
+*  434MHz RF Transmitter
+*  HT-12E Encoder IC
+*  MPU6050 Accelerometer/Gyroscope Sensor
+*  750KΩ Resistor
 
-***
-Welcome to the Team-18 wiki!
-# project
-## project
-### project
-![](http://2.bp.blogspot.com/_RlP8UMtYo4s/SOXgb06PfwI/AAAAAAAAAF8/YWapXgcgktA/s400/1.JPG)
-***
-|Roll no.|name|usn|email id|
-|------|----|---|--------|
-|1317|Spoorti|01fe18bcs220|01fe18bcs220@kletech.ac.in|
-|1348|Darshan|01fe18bee029|01fe18bee029@kletech.ac.in|
-# Delete this page
+
+
+
+
+
+
+
+References:
+#####
+[1]https://www.electronicshub.org/hand-gesture-controlled-robot/
+#####
+[2]https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg
