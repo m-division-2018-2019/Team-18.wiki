@@ -4,6 +4,8 @@
 --------------------------
 1.We searched through internet,YouTube videos and other online sites.
 #####
+2.Existing solutions to our need statement : Stephen Hawking used to use a sign and gesture controlled system and other tools for communication(AAC).[3]
+#####
 3.Referred Websites are:
 * YouTube
 * https://skyfilabs.com/workshops/gesture-based-robotics
@@ -34,3 +36,4 @@ References:
 [1]https://www.electronicshub.org/hand-gesture-controlled-robot/
 #####
 [2]https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg
+[3]http://theconversation.com/the-technology-that-gave-stephen-hawking-a-voice-should-be-accessible-to-all-who-need-it-93418
