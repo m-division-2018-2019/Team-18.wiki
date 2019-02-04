@@ -1,5 +1,76 @@
-####
-####
-####
-####
-![](https://kletech.b-cdn.net/wp-content/uploads/2018/03/KLE-Tech-logo.png)
+# Gathering Pertaining Information
+## Need Statement: 
+Robotics is  current emerging technology in field of science.Hence there is a need of Gesture based robotics which is slowly gaining its momentum in industrial applications. 
+## Introduction
+Robotics is the new emerging booming field,which will be of great use to society in the coming years.These days many type of wireless robots are being developed and are used in various applications.Robotic arm is controlled wirelessly with help of hand gestures which transmit signals to robot through an auto device fixed on gloves put on hands rather than controlling it manually through a conventional remote controller.Robot moves and acts in manner depending on the gesture made by the fingers and hand from a distance.[1]
+
+![](https://maker.pro/storage/d53a5a5/d53a5a5a72678b406315913a935e40b2.jpeg)
+fig 1
+--------------------------
+1.Some of the Sources for information are:
+We searched through internet,YouTube videos and other online sites.
+#####
+2.Existing solutions to our need statement : 
+#####
+3.Referred Websites are:
+* https://www.youtube.com/watch?v=ysECFSmehhY
+* https://www.youtube.com/watch?v=ouda7E6OGUU
+* https://www.youtube.com/watch?v=AUseKV4cGWU
+* https://www.youtube.com/watch?v=Us62Z9nC6wM
+* https://www.youtube.com/watch?v=_BdAGCs56NI
+* https://www.youtube.com/watch?v=ebx1oecOEl4
+* https://www.youtube.com/watch?v=5z5evInThP4
+#####
+4.
+[2]Components and sub-components needed for the gesture controlled robotic arm are:
+### 
+* Arduino Uno
+* 1000 µF capacitor(4 pieces)
+* 100 nF capacitor(4 pieces)
+* Servo motor(SG 90-four pieces)
+* 10K pot-Variable resistor(4 pieces)
+* Power supply(5V)
+### Arduino Uno
+![](https://tse3.mm.bing.net/th?id=OIP.hDrkJdgn0i-VU5GBjVh9NQHaFK&pid=15.1&P=0&w=219&h=154)
+fig 2
+#####
+Arduino Uno is micro-controller board based on the ATmega328P. It has 14 digital input or output pins(of which six can be used as PWM outputs),six analogue inputs, 16 MHz quartz crystal ,a USB connection,a power jack,an ICSP header and a reset button. Arduino Uno can be programmed with the Arduino Software(IDE).[3]
+### 1000 µF Capacitor
+![](https://tse4.mm.bing.net/th?id=OIP.yf7Sm5hvMgCxEbjTmu5G2gAAAA&pid=15.1&P=0&w=206&h=168)
+fig 3
+#####
+Capacitor is a passive component that stores energy in the form of an electrostatic field.It consists of two conducting plates separated by insulator material called dielectric.Capacitance also depends on dielectric constant of the substance separating plates.Capacitor is commonly used in conjunction with transistors in dynamic random access memory(DRAM).They must be recharged thousands of times per second or the DRAM will lose its data.[4]
+### Servo motor
+![](https://tse2.mm.bing.net/th?id=OIP.LAiMBlsxd7VS8zot3LvBnwHaFj&pid=15.1&P=0&w=207&h=156)
+fig 4
+#####
+Servo motor is a linear or rotary actuator that provides fast precesion position control for closed loop position controlled applications.They have a high speed response due to low inertia and are designed with small diameter and long rotor length.Servo motor work on servo mechanism that uses position feedback to control speed and final position of the motor.It uses encoder or speed feedback and position.This feedback signal is compared with the input command position and produces error signal.The error signal available at the output of error detector is not enough to drive motor.Error detector followed by a servo amplifier raises voltage and power level of error signal and then turns the shaft of motor to desired position.[5]
+### 10K pot-Variable resistor
+![](http://i.ebayimg.com/images/i/130489962452-0-1/s-l1000.jpg)
+fig 5
+#####
+Variable resistor or they often called potentiometers are used in many areas of electronics.They are used for volume and gain control as well as a variety of other application.For convenience variable resistors are made by having a fixed resistor with a variable tapping point.As result of this arrangement these devices are often called potentiometers or 'pots' for short.This name is derived from the configuration used for many in early days of electricity for measuring voltage. Potentiometer consisted of length of resistance wire with a tapping point that could be moved along the wire the same configuration as that used in these variable resistors.[6]
+### Power Supply
+![](http://i.ebayimg.com/images/i/271661471038-0-1/s-l1000.jpg)
+fig 6
+#####
+Power supply is a component that supplies power to at least one electric load.As it converts one type of electrical power to another,but it may convert different form of energy such as solar,mechanical,chemical into electrical energy.Power supply provides components with electric power.It is also known as power supply unit,power brick or power adapter.[7]
+
+
+
+
+
+
+
+
+
+
+References:
+#####
+[1]http://ripublication.com/aeee/80_pp%20%20%20%20601-606.pdf
+[2]https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
+[3]https://electronicsforu.com/tag/arduino-uno-projects
+[4]https://whatis.techtarget.com/definition/capacitor-capacitance
+[5]https://www.electronicshub.org/servo-motors/
+[6]https://www.electronics-notes.com/articles/electronic_components/resistors/variable-resistors-potentiometers.php
+[7]https://www.techopedia.com/definition/1756/power-supply
