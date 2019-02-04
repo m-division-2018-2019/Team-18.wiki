@@ -1,6 +1,7 @@
 # Gathering Pertaining Information
-## Need Statement: Gesture Controlled Robotics
-![](https://i.ytimg.com/vi/rejZmqRrKMc/maxresdefault.jpg)               Fig 1 Gesture Controlled Robotics[2]
+## Need Statement: 
+
+![](https://maker.pro/storage/d53a5a5/d53a5a5a72678b406315913a935e40b2.jpeg)
 --------------------------
 1.We searched through internet,YouTube videos and other online sites.
 #####
