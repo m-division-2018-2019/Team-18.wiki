@@ -16,14 +16,14 @@
 |   1.|It should be a Hand Gesture controlled Robotic Arm.|
 |   2.|It should be easy to use.|
 |   3.|It should be also have a emergency power backup. |
-|   4.|It should be compact.|
+|   4.|It should be cost effective.|
 |   5.|It should be quick and smooth in its working.|
 ## Prioritizing Objectives for the Robotic Arm
 |Objectives|Gesture Control|Power Backup|Compactness|Quick and Smoothness|Easiness in usage|Score|
 |---|---|--|--|--|--|--|
 |Gesture Control|***|1|1|1|1|4|
 |Power Backup|0|***|1|1|0|2|
-|Compactness|0|0|***|1|0|1|
+|Cost effective|0|0|***|1|0|1|
 |Quick and Smoothness|0|0|0|***|0|0|
 |Easiness in usage|0|1|1|1|***|3|
 
@@ -31,7 +31,7 @@
 * Hand Gesture controlled robotic arm.
 * Easy to use.
 * Power backup.
-* Compactness.
+* Cost effective.
 * Quick and smoothness.
 ## Functions:
 * It should sense hand gestures from a glove to pick up required objects.
@@ -40,5 +40,5 @@
 ## Constraints:
 * Cost
 * Size
-# Problem Definition:
-## Develop a Gestured Controlled Robotic Arm which is easy to use,having Power backup,compact and quick and smooth in its work.
+# Problem Definition 1.1:
+## Develop a Gestured Controlled Robotic Arm which is easy to use,having Power backup,cost effective and quick and smooth in its work.
