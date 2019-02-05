@@ -23,7 +23,7 @@ Client: KLETECH
 |   4.|It should be cost effective.|
 |   5.|It should be quick and smooth in its working.|
 ## Prioritizing Objectives for the Robotic Arm
-|Objectives|Gesture Control|Power Backup|Compactness|Quick and Smoothness|Easiness in usage|Score|
+|Objectives|Gesture Control|Power Backup|Cost Effectiveness|Quick and Smoothness|Easiness in usage|Score|
 |---|---|--|--|--|--|--|
 |Gesture Control|***|1|1|1|1|4|
 |Power Backup|0|***|1|1|0|2|
