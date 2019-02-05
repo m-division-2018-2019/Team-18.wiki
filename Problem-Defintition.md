@@ -44,5 +44,6 @@ Client: KLETECH
 ## Constraints:
 * Cost
 * Size
+* Weight
 # Problem Definition 1.1:
 ## Develop a Gestured Controlled Robotic Arm which is easy to use,having Power backup,cost effective and quick and smooth in its work.
