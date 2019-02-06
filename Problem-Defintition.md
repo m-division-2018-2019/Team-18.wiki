@@ -35,7 +35,7 @@ Client: KLETECH
 * Hand Gesture controlled robotic arm.
 * Easy to use.
 * Power backup.
-* Cost effective.
+* Cost effectiveness.
 * Quick and smoothness.
 ## Functions:
 * It should sense hand gestures from a glove to pick up required objects.
