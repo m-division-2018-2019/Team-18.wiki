@@ -27,7 +27,7 @@ Client: KLETECH
 |---|---|--|--|--|--|--|
 |Gesture Control|***|1|1|1|1|4|
 |Power Backup|0|***|1|1|0|2|
-|Cost effective|0|0|***|1|0|1|
+|Cost effectiveness|0|0|***|1|0|1|
 |Quick and Smoothness|0|0|0|***|0|0|
 |Easiness in usage|0|1|1|1|***|3|
 
