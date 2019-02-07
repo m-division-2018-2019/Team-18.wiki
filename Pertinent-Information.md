@@ -87,4 +87,8 @@ References:
 [7]https://www.techopedia.com/definition/1756/power-supply 
 
 
-
+# components and there working principle 
+|SI NO|components used | mechanism or principle|links|
+|-----|----------------|-----------------------|-----|
+| 01  |   MPU6050      |The MPU6050 is one of the most commonly used Sensor Modules by hobbyists and enthusiasts. It consists of Accelerometer and Gyroscope on the same IC and provides 6 Degrees of Freedom (3-axis of Accelerometer and 3-axis of Gyroscope).                            |https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 02  |RF Transmitter and Receiver Modules|This is a ASK Hybrid Transmitter and receiver module operates at 433Mhz frequency. This module has a crystal stabilized oscillator for maintain accurate frequency control for best range. There we have to need only one antenna externally for this module.|https://circuitdigest.com/electronic-circuits/rf-controlled-robot-without-microcontroller/|           
