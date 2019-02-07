@@ -85,3 +85,6 @@ References:
 [5]https://www.electronicshub.org/servo-motors/         
 [6]https://www.electronics-notes.com/articles/electronic_components/resistors/variable-resistors-potentiometers.php
 [7]https://www.techopedia.com/definition/1756/power-supply 
+
+
+
