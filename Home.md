@@ -12,9 +12,16 @@ We searched through internet,YouTube videos and other online sites.
 #####
 2.Existing solutions to our need statement : 
 https://www.youtube.com/watch?v=QDZi815duTo
-* In this case we can use our smartphone orientation sensor to control a robotic arm.The servo motors are controlled by the orientation sensors data through mapping function,and the grabber is controlled with proximity sensor. 
-
- 
+* In this case we can use our smartphone orientation sensor to control a robotic arm.The servo motors are controlled by the orientation sensors data through mapping function,and the grabber is controlled with proximity sensor.
+#####
+https://www.youtube.com/watch?v=_BdAGCs56NI
+* It is microcontroller based project kit allows user to control robotic arm wirelessly using hand motions.
+#####
+https://www.youtube.com/watch?v=Q1O_wVTt_VM
+* Flex sensing glove made with sensors from strips of Velostat that controls 3D printed robotic arm.
+#####
+ https://www.youtube.com/watch?v=uWDuePQoSIs
+* It is made of bluetooth controlled robotic arm using arduino.
 #####
 3.Referred Websites are:
 * https://www.youtube.com/watch?v=ysECFSmehhY
@@ -36,27 +43,27 @@ https://www.youtube.com/watch?v=QDZi815duTo
 * Power supply(5V)
 ### Arduino Uno
 ![](https://tse3.mm.bing.net/th?id=OIP.hDrkJdgn0i-VU5GBjVh9NQHaFK&pid=15.1&P=0&w=219&h=154)
-fig 2
+                                            fig 2
 #####
 Arduino Uno is micro-controller board based on the ATmega328P. It has 14 digital input or output pins(of which six can be used as PWM outputs),six analogue inputs, 16 MHz quartz crystal ,a USB connection,a power jack,an ICSP header and a reset button. Arduino Uno can be programmed with the Arduino Software(IDE).[3]
 ### 1000 µF Capacitor
 ![](https://tse4.mm.bing.net/th?id=OIP.yf7Sm5hvMgCxEbjTmu5G2gAAAA&pid=15.1&P=0&w=206&h=168)
-fig 3
+                                 fig 3
 #####
 Capacitor is a passive component that stores energy in the form of an electrostatic field.It consists of two conducting plates separated by insulator material called dielectric.Capacitance also depends on dielectric constant of the substance separating plates.Capacitor is commonly used in conjunction with transistors in dynamic random access memory(DRAM).They must be recharged thousands of times per second or the DRAM will lose its data.[4]
 ### Servo motor
 ![](https://tse2.mm.bing.net/th?id=OIP.LAiMBlsxd7VS8zot3LvBnwHaFj&pid=15.1&P=0&w=207&h=156)
-fig 4
+                                      fig 4
 #####
 Servo motor is a linear or rotary actuator that provides fast precesion position control for closed loop position controlled applications.They have a high speed response due to low inertia and are designed with small diameter and long rotor length.Servo motor work on servo mechanism that uses position feedback to control speed and final position of the motor.It uses encoder or speed feedback and position.This feedback signal is compared with the input command position and produces error signal.The error signal available at the output of error detector is not enough to drive motor.Error detector followed by a servo amplifier raises voltage and power level of error signal and then turns the shaft of motor to desired position.[5]
 ### 10K pot-Variable resistor
-![](http://i.ebayimg.com/images/i/130489962452-0-1/s-l1000.jpg)
-fig 5
+![](https://tse3.mm.bing.net/th?id=OIP.gcZZ2pJjypeX2kOnqnnQvgHaIr&pid=15.1&P=0&w=300&h=300)
+                                     fig 5
 #####
 Variable resistor or they often called potentiometers are used in many areas of electronics.They are used for volume and gain control as well as a variety of other application.For convenience variable resistors are made by having a fixed resistor with a variable tapping point.As result of this arrangement these devices are often called potentiometers or 'pots' for short.This name is derived from the configuration used for many in early days of electricity for measuring voltage. Potentiometer consisted of length of resistance wire with a tapping point that could be moved along the wire the same configuration as that used in these variable resistors.[6]
 ### Power Supply
-![](http://i.ebayimg.com/images/i/271661471038-0-1/s-l1000.jpg)
-fig 6
+![](https://tse1.mm.bing.net/th?id=OIP.60QVa4VC9q0z38FGdrjwSwAAAA&pid=15.1&P=0&w=300&h=300)
+                                   fig 6
 #####
 Power supply is a component that supplies power to at least one electric load.As it converts one type of electrical power to another,but it may convert different form of energy such as solar,mechanical,chemical into electrical energy.Power supply provides components with electric power.It is also known as power supply unit,power brick or power adapter.[7]
 
@@ -71,10 +78,10 @@ Power supply is a component that supplies power to at least one electric load.As
 
 References:
 #####
-[1]http://ripublication.com/aeee/80_pp%20%20%20%20601-606.pdf
-[2]https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial
-[3]https://electronicsforu.com/tag/arduino-uno-projects
-[4]https://whatis.techtarget.com/definition/capacitor-capacitance
-[5]https://www.electronicshub.org/servo-motors/
+[1]http://ripublication.com/aeee/80_pp%20%20%20%20601-606.pdf                              
+[2]https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial                 
+[3]https://electronicsforu.com/tag/arduino-uno-projects               
+[4]https://whatis.techtarget.com/definition/capacitor-capacitance             
+[5]https://www.electronicshub.org/servo-motors/         
 [6]https://www.electronics-notes.com/articles/electronic_components/resistors/variable-resistors-potentiometers.php
-[7]https://www.techopedia.com/definition/1756/power-supply
+[7]https://www.techopedia.com/definition/1756/power-supply 
