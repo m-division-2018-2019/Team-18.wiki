@@ -16,7 +16,8 @@ Client: KLETECH
 |What should the height of the arm or the device be?|Identify Constraints|
 |What is the maximum weight to be lifted? |
 |What must the maximum weight of device be?| 
-|What shapes are of the objects|
+|What shapes are of the objects to be lifted|
+|  |
 |Which movement should it mimic?|Establish Functions|
 |What objects does it usually pick up?|
 |Will it also be used to dispense objects?|
