@@ -49,14 +49,14 @@ Client: KLETECH
 * Having Assorted gesture controls.
 * Having ruggedness by use of acrylic arm.
 
-## Constraints:
+## List of Constraints identified:
 * It must cost around 5,000 Rupees
 * Its height should be under 1 ft.
 * Its weight must be below 3 kilograms.
 * It can pick up cubical objects with precision.
 * The weight of the objects to be picked must be under 1 kilograms.
 
-## Functions:
+## List of Functions:
 * The arm should mimic the movement of the glove worn by the user simultaneously.
 * It should pick up small objects with precision.
 * It should also place objects at a desired location.
