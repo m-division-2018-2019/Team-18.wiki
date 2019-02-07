@@ -11,6 +11,10 @@ fig 1
 We searched through internet,YouTube videos and other online sites.
 #####
 2.Existing solutions to our need statement : 
+https://www.youtube.com/watch?v=QDZi815duTo
+* In this case we can use our smartphone orientation sensor to control a robotic arm.The servo motors are controlled by the orientation sensors data through mapping function,and the grabber is controlled with proximity sensor. 
+
+ 
 #####
 3.Referred Websites are:
 * https://www.youtube.com/watch?v=ysECFSmehhY
