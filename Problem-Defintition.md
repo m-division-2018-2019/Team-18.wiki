@@ -63,6 +63,7 @@ Client: KLETECH
 * It should also place objects at a desired location.
 * It should readjust itself to a default position after use.
 * It should notify when the user is about to go out of range.
+* It should record video and send through bluetooth
 
 ## Problem definition version 1.1
 The gesture based robotic arm which is used remotely in a hazardous chemical condition with camera for video feedback ,which is controlled up to vast range of 25 meters and must be cost effective with use of rechargeable batteries,with mobility and should have assorted gesture control.
