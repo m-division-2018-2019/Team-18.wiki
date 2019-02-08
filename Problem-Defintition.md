@@ -1,5 +1,7 @@
 # Problem Definition
-Designers: EE Team 18
+Designers: Team 18:
+
+Soujanya Vernekar,Spoorti Hebbar,Darshan and Shreyas V.
 
 Client: KLETECH
 
