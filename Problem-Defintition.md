@@ -47,7 +47,7 @@ Client: KLETECH
 ## Ranking of objectives in decreasing order of importance:
 * Be Rugged and nonreactive in to various Chemical objects in the industry. 
 * Having vast range of control about 25 meters.
-* Must be Cost effective and mobile hence use rechargeable batteries.
+* Must be Cost effective hence use rechargeable batteries.
 * Mobile.
 * Having Assorted gesture controls.
 
