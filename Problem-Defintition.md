@@ -64,6 +64,7 @@ Client: KLETECH
 * It should also place objects at a desired location.
 * It should readjust itself to a default position after use.
 * It should notify when the user is about to go out of range.
+* It should also contain a mini game.
 ## Problem definition version 1.1
 The gesture based robotic arm which is controlled up to vast range of 25 meters and must be cost effective with use of rechargeable batteries,with movable wheels and should have assorted gesture control,and should have ruggedness by use of acrylic arm.
 ## Problem definition version 1.2
