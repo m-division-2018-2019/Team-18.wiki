@@ -5,6 +5,7 @@ Robotics is  current emerging technology in field of science.Hence there is a ne
 Robotics is the new emerging booming field,which will be of great use to society in the coming years.These days many type of wireless robots are being developed and are used in various applications.Robotic arm is controlled wirelessly with help of hand gestures which transmit signals to robot through an auto device fixed on gloves put on hands rather than controlling it manually through a conventional remote controller.Robot moves and acts in manner depending on the gesture made by the fingers and hand from a distance.[1]
 
 ![](https://maker.pro/storage/d53a5a5/d53a5a5a72678b406315913a935e40b2.jpeg)
+
 fig 1
 --------------------------
 1.Some of the Sources for information are:
@@ -68,7 +69,13 @@ Variable resistor or they often called potentiometers are used in many areas of 
 Power supply is a component that supplies power to at least one electric load.As it converts one type of electrical power to another,but it may convert different form of energy such as solar,mechanical,chemical into electrical energy.Power supply provides components with electric power.It is also known as power supply unit,power brick or power adapter.[7]
 
 
-
+# components and their working principle 
+|SI NO|components used | mechanism or principle|links|
+|-----|----------------|-----------------------|-----|
+| 01  |   MPU6050      |The MPU6050 is one of the most commonly used Sensor Modules by hobbyists and enthusiasts. It consists of Accelerometer and Gyroscope on the same IC and provides 6 Degrees of Freedom (3-axis of Accelerometer and 3-axis of Gyroscope).                            |https://www.electronicshub.org/hand-gesture-controlled-robot/|
+| 02  |RF Transmitter and Receiver Modules|This is a ASK Hybrid Transmitter and receiver module operates at 433Mhz frequency. This module has a crystal stabilized oscillator for maintain accurate frequency control for best range. There we have to need only one antenna externally for this module.|https://circuitdigest.com/electronic-circuits/rf-controlled-robot-without-microcontroller/|
+| 03  |  HT12E          |HT12E starts working with a low signal on the TE pin. After receiving a low signal the HT12E starts the transmission of 4 data bits as shown in the timing diagram above. And the output cycle will repeats based on the status of the TE pin in the IC. If the TE pin retains the low signal the cycle repeats as long as the low signal in the TE pin exists. The encoder IC will be in standby mode if the TE pin is disabled and thus the status of this pin was necessary for encoding process. The address of these bits can be set through A0 – A7 and the same scheme should be used in decoders to  retrieve the signal bits.                   |https://www.gadgetronicx.com/working-of-ht12e-encoder-ic/|
+| 04  |    HT12D        |HT12D converts the serial input into parallel outputs. It decodes the serial addresses and data received by, say, an RF receiver, into parallel data and sends them to output data pins. The serial input data is compared with the local addresses three times continuously. The input data code is decoded when no error or unmatched codes are found. A valid transmission in indicated by a high signal at VT pin.|https://www.engineersgarage.com/electronic-components/ht12d-datasheet|  
 
 
 
@@ -85,12 +92,4 @@ References:
 [5]https://www.electronicshub.org/servo-motors/         
 [6]https://www.electronics-notes.com/articles/electronic_components/resistors/variable-resistors-potentiometers.php
 [7]https://www.techopedia.com/definition/1756/power-supply 
-
-
-# components and there working principle 
-|SI NO|components used | mechanism or principle|links|
-|-----|----------------|-----------------------|-----|
-| 01  |   MPU6050      |The MPU6050 is one of the most commonly used Sensor Modules by hobbyists and enthusiasts. It consists of Accelerometer and Gyroscope on the same IC and provides 6 Degrees of Freedom (3-axis of Accelerometer and 3-axis of Gyroscope).                            |https://www.electronicshub.org/hand-gesture-controlled-robot/|
-| 02  |RF Transmitter and Receiver Modules|This is a ASK Hybrid Transmitter and receiver module operates at 433Mhz frequency. This module has a crystal stabilized oscillator for maintain accurate frequency control for best range. There we have to need only one antenna externally for this module.|https://circuitdigest.com/electronic-circuits/rf-controlled-robot-without-microcontroller/|
-| 03  |  HT12E          |HT12E starts working with a low signal on the TE pin. After receiving a low signal the HT12E starts the transmission of 4 data bits as shown in the timing diagram above. And the output cycle will repeats based on the status of the TE pin in the IC. If the TE pin retains the low signal the cycle repeats as long as the low signal in the TE pin exists. The encoder IC will be in standby mode if the TE pin is disabled and thus the status of this pin was necessary for encoding process. The address of these bits can be set through A0 – A7 and the same scheme should be used in decoders to  retrieve the signal bits.                   |https://www.gadgetronicx.com/working-of-ht12e-encoder-ic/|
-| 04  |    HT12D        |HT12D converts the serial input into parallel outputs. It decodes the serial addresses and data received by, say, an RF receiver, into parallel data and sends them to output data pins. The serial input data is compared with the local addresses three times continuously. The input data code is decoded when no error or unmatched codes are found. A valid transmission in indicated by a high signal at VT pin.|https://www.engineersgarage.com/electronic-components/ht12d-datasheet|               
+             
