@@ -1,7 +1,7 @@
 # Problem Definition
 Designers: Team 18:
 
-Soujanya Vernekar,Spoorti Hebbar,Darshan and Shreyas V.
+Soujanya Vernekar,Spoorti Hebbar,Darshan k and Shreyas V.
 
 Client: KLETECH
 
