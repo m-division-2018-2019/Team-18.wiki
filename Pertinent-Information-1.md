@@ -12,5 +12,7 @@ The first part is getting data from the MPU6050 Accelerometer Gyro Sensor by the
 
 The second part of the project is the Wireless Communication between the RF Transmitter and RF Receiver. The RF Transmitter, upon receiving data from Arduino (through the Encoder IC), transmits it through the RF Communication to the RF Receiver.
 
-Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot. 
+Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot.
+
+https://www.electronicshub.org/hand-gesture-controlled-robot/#Working_of_Hand_Gesture_Controlled_Robot. 
 
