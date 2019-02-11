@@ -3,3 +3,13 @@
  # Gesture Controlled Robot
  Gesture controlled robot is a kind of robot which functions depending upon the signals given through hand gestures. Here one only needs to move hand to control robot. Interacting with the devices in 3Dspace is a special, almost a surreal kind of feeling and applications for gesture based input are limitless.
 Instead of using a remote control with buttons or a joystick, the gestures of the hand are used to control the motion of the robot.
+## Existing Solutions
+ ## Pick and Place Robot  using Arduino - Spinel Crux L2 
+
+![](https://hackster.imgix.net/uploads/attachments/582736/spinel-crux-l2-758x752_cD0Rbfyyah.jpg?auto=compress%2Cformat&amp;w=680&amp;h=510&amp;fit=max)
+## Principle of Hand Gesture Controlled Robot
+The first part is getting data from the MPU6050 Accelerometer Gyro Sensor by the Arduino. The Arduino continuously acquires data from the MPU6050 and based on the predefined parameters, it sends a data to the RF Transmitter.
+
+The second part of the project is the Wireless Communication between the RF Transmitter and RF Receiver. The RF Transmitter, upon receiving data from Arduino (through the Encoder IC), transmits it through the RF Communication to the RF Receiver.
+
+Finally, the third part of the project is decoding the Data received by the RF Receiver and sending appropriate signals to the Motor Driver IC, which will activate the Wheel Motors of the Robot.          
