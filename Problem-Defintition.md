@@ -10,10 +10,9 @@ Client: KLETECH
 |What type of device do you want?|
 |Where does the device come to use?|
 |How many control inputs(gestures) do you want?|
-|What should be the control range the arm?|  Establish client's objectives    |
-|Should it be mobile or fixed at a place ?|
-|What is the most convenient way for you to supply power| 
-|What speed is required?|
+|What should be the control range the arm?|  Establish client's objectives    | 
+|Would you like to spend generously on the Racer Bot? |
+|Do you want variable speed?|
 |                                |
 |What is your budget for the device?|
 |What should the height of the arm or the device be?|Identify Constraints|
@@ -30,26 +29,26 @@ Client: KLETECH
 |Sl no.| Objectives|
 |------|-----------|
 |   1.|Its control range should be large around 25 meters|
-|   2.|It should be very mobile.|
-|   3.|It should be cost effective|
-|   4.|It should have certain speed.|
+|   2.|It should be a Racer Bot with various speed.|
+|   3.|It should be cost effective.|
+|   4.|It should have good braking technique.|
 |   5.|It should be able to sense about 6 gesture controls.|
 
 ## Prioritizing Objectives for the Robotic Arm
-|Objectives|Vast Control Range|Mobility(wheels)|Cost Effectiveness|Ruggedness|Assorted Gesture Inputs|Score|
+|Objectives|Vast Control Range|Brakes|Cost Effectiveness|Speed Variance|Assorted Gesture Inputs|Score|
 |---|---|--|--|--|--|--|
-|Vast Control Range|***|1|1|0|1|3|
-|Mobility|0|***|0|0|1|1|
+|Vast Control Range|***|1|0|1|1|3|
+|Brakes|0|***|1|0|1|2|
 |Cost effectiveness|0|0|***|0|0|0|
-|Ruggedness|1|1|1|***|1|4|
+|Speed Variance|1|1|1|***|1|4|
 |Assorted Gesture Inputs|0|0|1|0|***|1|
 
 ## Ranking of objectives in decreasing order of importance:
-* Having ruggedness with use of acrylic arm.
+* Racer Bot with various speed.
 * Having vast range of control about 25 meters.
-* Must be Cost effective.
-* Mobile.
+* Good braking technique.
 * Having Assorted gesture controls.
+* Must be Cost effective.
 
 ## List of Constraints identified:
 * It must cost around 5,000 Rupees
@@ -63,12 +62,13 @@ Client: KLETECH
 * It should also place objects at a desired location.
 * It should move with high linear speed.
 * It should notify when the user is about to go out of range.
+* It should be able to switch from one speed to another.
 
 ## Problem definition version 1.1
-The gesture based robotic arm which is rugged and controls up to vast range of 25 meters and must be cost effective with use of rechargeable batteries,mobility and should have assorted gesture control.
+The gesture based racing bot with various speed,Having vast range of control about 25 meters, with good braking technique,having assorted gesture controls,and it must be cost effective.
 
 ## Problem definition version 1.2
-The gesture based robotic arm which is rugged and controls up to vast range of 25 meters and must be cost effective with use of rechargeable batteries,with mobility and should have assorted gesture control.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.
+The gesture based  racing bot with various speed,Having vast range of control about 25 meters, with Good braking technique,having Assorted gesture controls,and it must be cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.
 
 ## Problem definition version 1.3
-The gesture based robotic arm which is rugged and controls up to vast range of 25 meters and must be cost effective with use of rechargeable batteries,with mobility and should have assorted gesture control.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.It should mimic the movement of smartphone simultaneously,pick up small object quickly with precision,should place a object at desired location, notify when user is about to cross the range. 
+The gesture based  racing bot with various speed,Having vast range of control about 25 meters, with Good braking technique,Having Assorted gesture controls,and it must be Cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.It should mimic the movement of smartphone simultaneously,It should move with high speed,pick up small object quickly with precision,should place a object at desired location, notify when user is about to cross the range and switch quickly from one speed to another. 
