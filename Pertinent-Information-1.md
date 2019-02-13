@@ -17,12 +17,20 @@ Finally, the third part of the project is decoding the Data received by the RF R
 https://www.electronicshub.org/hand-gesture-controlled-robot/#Working_of_Hand_Gesture_Controlled_Robot. 
 
 ## Components used
-Arduino Nano
+1]Arduino Nano
 
-434MHz RF Transmitter
+2]434MHz RF Transmitter
 
-HT-12E Encoder IC
+3]HT-12E Encoder IC
 
-MPU6050 Accelerometer/Gyroscope Sensor
+4]MPU6050 Accelerometer/Gyroscope Sensor
 
-750KΩ Resistor
+5]750KΩ Resistor
+
+6]DC Motors
+
+7]Accelerometer
+
+8]HT12D
+
+9]HT12E
