@@ -1,7 +1,7 @@
 # Need statement
 ##  Gesture controlled robot which pick and place the objects and dispenses at the given point  
  # Gesture Controlled Robot
- Gesture controlled robot is a kind of robot which functions depending upon the signals given through hand gestures. Here one only needs to move hand to control robot. Interacting with the devices in 3Dspace is a special, almost a surreal kind of feeling and applications for gesture based input are limitless.
+ Gesture controlled robot is a kind of robot which functions depending upon the signals given through hand gestures. Here one only needs to move hand to control robot. Interacting with the devices in 3Dspace is a special, almost a surreal kind of fe## ## eling and applications for gesture based input are limitless.
 Instead of using a remote control with buttons or a joystick, the gestures of the hand are used to control the motion of the robot.
 ## Existing Solutions
  ## Pick and Place Robot  using Arduino - Spinel Crux L2 
@@ -16,3 +16,13 @@ Finally, the third part of the project is decoding the Data received by the RF R
 
 https://www.electronicshub.org/hand-gesture-controlled-robot/#Working_of_Hand_Gesture_Controlled_Robot. 
 
+## Components used
+Arduino Nano
+
+434MHz RF Transmitter
+
+HT-12E Encoder IC
+
+MPU6050 Accelerometer/Gyroscope Sensor
+
+750KΩ Resistor
