@@ -44,7 +44,7 @@ Client: KLETECH
 |Assorted Gesture Inputs|0|0|1|0|***|1|
 
 ## Ranking of objectives in decreasing order of importance:
-* Racer Bot with various speed.
+* Racer Bot with high speed and quick ability to pick up objects.
 * Having vast range of control about 25 meters.
 * Good braking technique.
 * Having Assorted gesture controls.
@@ -57,18 +57,17 @@ Client: KLETECH
 * The weight of the objects to be picked must be under 500 grams.
 
 ## List of Functions:
-* The arm should mimic the gesture of the smartphone simultaneously.
+* The robot should sense and follow  gesture instructions of the smartphone simultaneously.
 * It should pick up cubes very quickly and precisely.
 * It should also place objects at a desired location.
-* It should move with high linear speed.
 * It should notify when the user is about to go out of range.
 * It should be able to switch from one speed to another.
 
 ## Problem definition version 1.1
-The gesture based racing bot with various speed,Having vast range of control about 25 meters, with good braking technique,having assorted gesture controls,and it must be cost effective.
+The gesture based Racer Bot with high speed and quick ability to pick up objects,Having vast range of control about 25 meters, with good braking technique,having assorted gesture controls,and it must be cost effective.
 
 ## Problem definition version 1.2
-The gesture based  racing bot with various speed,Having vast range of control about 25 meters, with Good braking technique,having Assorted gesture controls,and it must be cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.
+The gesture based  Racer Bot with high speed and quick ability to pick up objects, with Good braking technique,having Assorted gesture controls,and it must be cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.
 
 ## Problem definition version 1.3
-The gesture based  racing bot with various speed,Having vast range of control about 25 meters, with Good braking technique,Having Assorted gesture controls,and it must be Cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.It should mimic the movement of smartphone simultaneously,It should move with high speed,pick up small object quickly with precision,should place a object at desired location, notify when user is about to cross the range and switch quickly from one speed to another. 
+The gesture based  Racer Bot with high speed and quick ability to pick up objects,Having vast range of control about 25 meters, with Good braking technique,Having Assorted gesture controls,and it must be Cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be under 500 grams.The robot should sense and follow  gesture instructions of the smartphone simultaneously,pick up small object quickly with precision,should place a object at desired location, notify when user is about to cross the range and switch quickly from one speed to another. 
