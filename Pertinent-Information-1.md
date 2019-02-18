@@ -38,4 +38,4 @@ https://www.electronicshub.org/hand-gesture-controlled-robot/#Working_of_Hand_Ge
 ### components and their fuctions
 |SI NO|components|working|links|
 |-----|----------|-------|-----|
-| 01  |Arduino Nano|
+| 01  |Arduino Nano|Arduino Uno is micro-controller board based on the ATmega328P. It has 14 digital input or output pins(of which six can be used as PWM outputs),six analogue inputs, 16 MHz quartz crystal ,a USB connection,a power jack,an ICSP header and a reset button. Arduino Uno can be programmed with the Arduino Software(IDE)|
