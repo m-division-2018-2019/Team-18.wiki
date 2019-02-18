@@ -9,4 +9,12 @@ The gesture based Racer Bot with high speed and quick ability to pick up objects
 
 # Morphological chart
 |Sl no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|---|----------|-------|------|------|-------| 
+|------|----------|--------|----|-----|------|
+|1|1)Sensing|Dynamic gesture sensing Bluetooth using Mobile App| IR Hand Glove|Image Processing sensor| Static gesture sensing Phone Application.| 
+|2|2.1)Moving Forward|3 Wheels|Track Wheels|Rollers|4 wheels| 
+|3|2.2)Picking up|Gear based Gripper|Pneumatic Gripper|Claw gripper|Servo Electric Grabber| 
+|4|2.3)Braking|Spring Engaged Friction Brake|Spring Engaged Tooth Brake|Spring Set Brakes|Permanent Magnetic Brakes| 
+|5|3.1)Sound Notification|NE555 piezo|Electromagnetic Buzzer|Passive Buzzer|Audio Jack| 
+|6|3.2)Light Notification|miniature LEDs|Pixel Kits|Application Specific LEDs|| 
+
+![](https://robotics.kawasaki.com/ja1/xyz/en/1803-01/img/1803-01_ph02.jpg)
