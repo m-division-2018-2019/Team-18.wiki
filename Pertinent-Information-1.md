@@ -34,3 +34,8 @@ https://www.electronicshub.org/hand-gesture-controlled-robot/#Working_of_Hand_Ge
 8]HT12D
 
 9]HT12E
+
+### components and their fuctions
+|SI NO|components|working|links|
+|-----|----------|-------|-----|
+| 01  |Arduino Nano|
