@@ -1,5 +1,5 @@
 # Problem Definition
-The gesture based gaming bot with high speed and quick ability to pick up objects,having range of control about 10 meters, having assorted gesture controls,it should be light weight and it must be cost effective.It must cost around Rs.5000,height should be under 1 feet,weight of the objects to be picked up should be under 500 grams.The bot should show quick response and follow gesture instructions of the smartphone simultaneously ,pick up small object quickly with precision,should place a object at desired location,notify when user is about to cross the range.
+The gesture based gaming bot with high speed and quick ability to pick up objects,having range of control about 10 meters, having assorted gesture controls,it should be light weight and it must be cost effective.It must cost around Rs.5000/-, and height should be under 1ft, weight of the objects to be picked up should be under 500 grams.The bot should show quick response for the user gesture. it should pick up object quickly with precision and also place them at desired location, and it should notify the user when it is crossing the operational range.
 # Black Box
 ![black box](https://user-images.githubusercontent.com/47062600/52954979-85e33a00-33b1-11e9-933a-3e088572035e.PNG)
 ## Major Functions and Sub functions
