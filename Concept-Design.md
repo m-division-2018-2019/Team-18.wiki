@@ -1,5 +1,5 @@
 # Problem Definition
-Design a system which should be able to pick and place object and should response quickly.It must work with high speed and quick ability to pick up objects,having range of control about 10 meters, having assorted gesture controls,it should be light weight and it must be cost effective.It must cost around Rs.5000/-, and height should be under 1ft, weight of the objects to be picked up should be under 500 grams.The bot should show quick response for the user gesture. it should pick up object quickly with precision and also place them at desired location, and it should notify the user when it is crossing the operational range.
+Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1ft. The weight of the objects to be picked up should be under 500 grams.It should pick up object quickly with precision and also place them at desired location, and it should notify the user when it is crossing the operational range.
 # Black Box
 ![black box](https://user-images.githubusercontent.com/47062600/52954979-85e33a00-33b1-11e9-933a-3e088572035e.PNG)
 ## Major Functions and Sub functions
