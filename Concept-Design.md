@@ -3,9 +3,10 @@ The gesture based gaming bot with high speed and quick ability to pick up object
 # Black Box
 ![black box](https://user-images.githubusercontent.com/47062600/52954979-85e33a00-33b1-11e9-933a-3e088572035e.PNG)
 ## Major Functions and Sub functions
-![](https://user-images.githubusercontent.com/47137748/52960714-66eba480-33bf-11e9-8153-2b39829971ae.PNG)
+![](https://user-images.githubusercontent.com/47137748/53000619-d0ff5a80-344e-11e9-84bb-0efb0807812c.PNG)
 # Glass Box
-![](https://user-images.githubusercontent.com/47137748/52961124-3a845800-33c0-11e9-86cc-4801232663bc.PNG)
+![](https://user-images.githubusercontent.com/47137748/53000374-33a42680-344e-11e9-9abc-44e9303e65b8.PNG)
+
 
 # Morphological chart
 |Sl no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
