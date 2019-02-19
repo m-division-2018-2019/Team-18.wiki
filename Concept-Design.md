@@ -3,9 +3,9 @@ Design a system which should be able to pick and place objects based on User's G
 # Black Box
 ![black box](https://user-images.githubusercontent.com/47062600/53005091-81259100-3458-11e9-92ad-01002210cbe1.PNG)
 # Functional Tree
-![](https://user-images.githubusercontent.com/47137748/53000619-d0ff5a80-344e-11e9-84bb-0efb0807812c.PNG)
+![](https://user-images.githubusercontent.com/47137748/53008883-5a6b5880-3460-11e9-8079-78368614bdac.PNG)
 # Glass Box
-![](https://user-images.githubusercontent.com/47137748/53000374-33a42680-344e-11e9-9abc-44e9303e65b8.PNG)
+![](https://user-images.githubusercontent.com/47137748/53008869-52131d80-3460-11e9-8a0b-1dd815f1418d.PNG)
 
 
 # Morphological chart
