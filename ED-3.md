@@ -14,6 +14,9 @@
 |Material|0|0|0|
 |Spatial|0|0|1|
 
+Explanation:-          
+        sub system sends commands to the moving unit, hence there is data interaction.sub system sends data to pick and placer,the notification unit is spatially connected to the sending and receiving unit.
+
  SUB SYSTEM 2
 
 |     |SUB SYSTEM 1|SUB SYSTEM 3|B SYSTEM 4|
@@ -43,3 +46,10 @@
 |Material|0|0|0|
 |Spatial|1|0|0|
 
+Explanation:
+
+SUB SYSTEM 4:
+    
+
+
+  
