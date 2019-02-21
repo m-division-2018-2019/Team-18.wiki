@@ -1,8 +1,8 @@
 ## Subsystems
 1. sending and receiving unit 
 2. movement unit
-3. pick and placer
-4. Notification
+3. pick and place
+4. Notification unit
 
 ## Interaction details
  SUB SYSTEM 1
@@ -15,7 +15,7 @@
 |**Spatial|0|0|1|**
 
 Explanation:-          
-        sub system sends commands to the moving unit, hence there is data interaction.sub system sends data to pick and placer,the notification unit is spatially connected to the sending and receiving unit.
+        sub system sends commands from the sending and receiving unit, hence there is data interaction.sub system receive the data to pick and place,the notification unit is spatially connected to the sending and receiving unit.
 
  SUB SYSTEM 2
 
@@ -25,6 +25,9 @@ Explanation:-
 |Data|1|0|0|
 |Material|0|0|0|
 |Spatial|0|0|0|
+
+Explanation:-
+sub system receive commands to the moving unit, hence there is data interaction. sub system sends data to pick and placer,the notification unit is spatially connected to the sending and receiving unit.
 
  SUB SYSTEM 3
 
