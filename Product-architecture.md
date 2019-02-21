@@ -15,7 +15,7 @@
 |**Spatial|0|0|1|**
 
 Explanation:-          
-        sub system sends commands from the sending and receiving unit, hence there is data interaction.sub system receive the data to pick and place,the notification unit is spatially connected to the sending and receiving unit.
+        sub system sends commands from the sending and receiving unit, hence there is data interaction.sub system send the data to pick and place,the notification unit is spatially connected to the sending and receiving unit.
 
  SUB SYSTEM 2
 
@@ -27,7 +27,7 @@ Explanation:-
 |Spatial|0|0|0|
 
 Explanation:-
-sub system receive commands to the moving unit, hence there is data interaction. sub system sends data to pick and placer,the notification unit is spatially connected to the sending and receiving unit.
+sub system receive commands from the sending and receiving  moving unit, hence there is data interaction. sub system receive data to pick and placer,the notification unit is spatially connected to the sending and receiving unit.
 
  SUB SYSTEM 3
 
