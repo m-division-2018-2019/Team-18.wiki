@@ -12,7 +12,7 @@
 |Energy interaction| 0|0|0|
 |Data|1|1|1|
 |Material|0|0|0|
-|Spatial|0|0|1|
+|**Spatial|0|0|1|**
 
 Explanation:-          
         sub system sends commands to the moving unit, hence there is data interaction.sub system sends data to pick and placer,the notification unit is spatially connected to the sending and receiving unit.
