@@ -27,3 +27,11 @@ The best concept selected is design idea 1
 ![img-20190219-wa0011](https://user-images.githubusercontent.com/47138745/53192137-ba662880-3633-11e9-89e0-f7797b0b521a.jpg)
 
 
+
+## design no 2
+
+
+
+![img-20190219-wa0009](https://user-images.githubusercontent.com/47138745/53192354-46785000-3634-11e9-9806-4646f8a9e1da.jpg)
+
+
