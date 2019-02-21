@@ -10,10 +10,17 @@
 |Pick and Place accuracy|8|
 
 ## PUGH Chart
-|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|Objectives |Weightage| Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-----|-----|-----|-----|-----|-----|
-|Cost|10|+|+|--|datum|
-|Aesthetics|6|0|+|-|datum|
-|Speed|9|++|+|+|datum|
-|Weight|7|+|-|+|datum|
-|Pick and Place accuracy|8|-|--|++|datum|
+|Cost|10|+(1)|+(1)|--(2)|datum|
+|Aesthetics|6|0|+(1)|-(1)|datum|
+|Speed|9|++(2)|+(1)|+(1)|datum|
+|Weight|7|+(1)|-(1)|+(1)|datum|
+|Pick and Place accuracy|8|-(1)|--(2)|++(2)|datum|
+| + score|     |35|25|32|   - |
+| - score|     |8|23|26| -  |
+|Total |      |27|2|6|  - |
+
+The best concept selected is design idea 1
+   
+Justifications:-
