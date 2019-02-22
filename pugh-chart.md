@@ -6,7 +6,7 @@
 |Cost|8|
 |Aesthetics|6|
 |Speed|9|
-|capacity to lift |10|
+|Capacity to lift |10|
 |Pick and Place accuracy|7|
 
 ## PUGH Chart
@@ -52,9 +52,9 @@ The best concept selected is design idea 3
  |objectives|score given| Justification|
  |----------|-----------|-------------|
  |Cost|-8|It is quite expensive to form all the links and mechanisms |
- |Aesthetics|-6|i has many links and does not look good|
- |Speed|9|it has 4 wheels and it is quick enough |
- |Capacity to lift|20|it is high capacity to lift objects|
- |Pick and Place accuracy|14|comparing to datum it picks and places more accurately |
+ |Aesthetics|-6|It has many links and does not look good|
+ |Speed|9|It has 4 wheels and it is quick enough.|
+ |Capacity to lift|20|It has high capacity to lift objects.|
+ |Pick and Place accuracy|14|Compared to datum it picks and places more accurately.|
 
 
