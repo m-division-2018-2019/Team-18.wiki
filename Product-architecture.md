@@ -1,7 +1,7 @@
 ## Subsystems
 1. Sending and receiving unit.
 2. Movement unit.
-3. Pick and place unit.
+3. Picking and placing unit.
 4. Notification unit.
 
 ## Interaction details
@@ -35,12 +35,12 @@ Explanation:-
 |     |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
 |------|---------|--------|------|
 |Energy interaction| 0|0|0|
-|Data|0|0|1|
+|Data|0|0|0|
 |Material|0|0|0|
 |Spatial|0|0|0|
 
 Explanation:
-    After picking and placing a object, it sends data to notification unit.
+   There is no interaction with the other subsystems.
 
  SUBSYSTEM 4
 
