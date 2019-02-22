@@ -17,9 +17,9 @@
 |Speed|9|++(2)|+(1)|+(1)|datum|
 |capacity to lift|10|-(1)|-(1)|++(2)|datum|
 |Pick and Place accuracy|7|-(1)|--(2)|++(2)|datum|
-| + score|     |35|25|32|   - |
-| - score|     |8|23|26| -  |
-|Total |      |27|2|6|  - |
+| + score|     |35|25|43|   - |
+| - score|     |8|23|2| -  |
+|Total |      |27|2|41|  - |
 
 The best concept selected is design idea 1
 
