@@ -21,7 +21,7 @@
 | - score|     |17|24|2| -  |
 |Total |      |9|-1|41|  - |
 
-The best concept selected is design idea 1
+The best concept selected is design idea 3
 
 ## Design no 1
 
@@ -51,10 +51,10 @@ The best concept selected is design idea 1
 
  |objectives|score given| Justification|
  |----------|-----------|-------------|
- |Cost|10|it is simple and cost effective|
- |Aesthetics|0|i has many links and does not look good|
- |Speed|18|it has 4 wheels  |
- |Weight|7|it is considerably light in weight|
- |Pick and Place accuracy|-8|comparing to datum it is less accurate |
+ |Cost|-8|It is quite expensive to form all the links and mechanisms |
+ |Aesthetics|-6|i has many links and does not look good|
+ |Speed|9|it has 4 wheels and it is quick enough |
+ |Capacity to lift|20|it is high capacity to lift objects|
+ |Pick and Place accuracy|14|comparing to datum it picks and places more accurately |
 
 
