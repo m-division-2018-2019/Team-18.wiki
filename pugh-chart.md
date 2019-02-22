@@ -45,14 +45,16 @@ The best concept selected is design idea 1
 
 ![img-20190219-wa0010](https://user-images.githubusercontent.com/47138745/53214660-7561e680-3673-11e9-8db4-1fa0abb602b9.jpg)
 
-we have selected design 1 
- Justifications
-|objectives|score given|justification|
-|----------|-----------|-------------|
-|Cost|10|it is simple and cost effective|
-|Aesthetics|0|i has many links and does not look good|
-|Speed|18|it has 4 wheels   
-|Weight|7|it is considerably light in weight|
-|Pick and Place accuracy|-8|comparing to datum it is less accurate |
+ We have selected design 1
+ 
+ ## Justifications:-
+
+ |objectives|score given| Justification|
+ |----------|-----------|-------------|
+ |Cost|10|it is simple and cost effective|
+ |Aesthetics|0|i has many links and does not look good|
+ |Speed|18|it has 4 wheels  |
+ |Weight|7|it is considerably light in weight|
+ |Pick and Place accuracy|-8|comparing to datum it is less accurate |
 
 
