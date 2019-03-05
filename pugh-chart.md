@@ -46,7 +46,7 @@ The best concept selected is design idea 3
 
 
 
- We have selected design 3
+ ## We have selected design 3
  
  ## Justifications:-
 
