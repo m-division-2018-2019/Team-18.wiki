@@ -24,13 +24,12 @@
 The best concept selected is design idea 3
 
 ## Design no 1
-
-
+![](https://user-images.githubusercontent.com/47062600/53802740-9b876080-3f68-11e9-8fd3-92e49e7b6c0c.jpg)
 
 
 
 ## Design no 2
-
+![](https://user-images.githubusercontent.com/47062600/53802746-a04c1480-3f68-11e9-99b3-49495265f904.jpg)
 
 
 
