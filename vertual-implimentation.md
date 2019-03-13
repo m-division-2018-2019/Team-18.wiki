@@ -8,5 +8,5 @@
 # bill of materials
 |SI No |product name |materials made | quantity |description|
 |------|----------|-------------|----------|-----------|
-|01    |Arduino mega 2560|silicon |1| it will store the data of the given compound|
+|01    |Arduino mega 2560|silicon |1| it will store the data of the given compound,Dev.kit: Arduino; SPI, TWI, UART; ICSP, USB B, pin strips, supply and ARDUINO MEGA 2560 REV3 |
 |02| Micro Servo - FS90R|         | 3|Servo Motors DC Motor 6VDC 0.12A 20.86oz.in 1Shaft,continuous Rotation Micro Servo Fs90r  ,SERVOMOTOR 130 RPM 5VDC |
