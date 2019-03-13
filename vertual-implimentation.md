@@ -10,5 +10,5 @@
 |------|----------|-------------|----------|-----------|
 |01    |Arduino mega 2560|silicon |1| it will store the data of the given compound,Dev.kit: Arduino; SPI, TWI, UART; ICSP, USB B, pin strips, supply and ARDUINO MEGA 2560 REV3 |
 |02| Micro Servo - FS90R| gears and motar        | 3|Servo Motors DC Motor 6VDC 0.12A 20.86oz.in 1Shaft,continuous Rotation Micro Servo Fs90r  ,SERVOMOTOR 130 RPM 5V DC |
-|03|jumping wire| conducting metal|15 to 20|Enclosure; Accessory; Jump Wire Bundle for Solder less Bread Board |04|breadboard |inside made from the conducting materials |1|it is having near 120 point jointing pins
+|03|jumping wire| conducting metal|15 to 20|Enclosure; Accessory; Jump Wire Bundle for Solder less Bread Board |04|breadboard |inside made from the conducting materials |1|it is having near 120 point jointing pins|
  
