@@ -12,6 +12,7 @@
 |02| Micro Servo - FS90R| gears and motar        | 3|Servo Motors DC Motor 6VDC 0.12A 20.86oz.in 1Shaft,continuous Rotation Micro Servo Fs90r  ,SERVOMOTOR 130 RPM 5V DC |
 |03|jumping wire| conducting metal|15 to 20|Enclosure; Accessory; Jump Wire Bundle for Solder less Bread Board |
 |04|breadboard |inside made from the conducting materials | 1 |it is having near 120 point jointing pins|
+
  
 
 
@@ -25,4 +26,10 @@
 ![Screenshot (2)](https://user-images.githubusercontent.com/47137350/54339186-17189a00-465a-11e9-9d9d-9ef8e594d041.png)
 
 
-
+#Bill of materials
+|SI no  |product name |material made |quantity |description |
+|-------|----------|------------|----------|-----------|
+|01     |Ardunio mega 2560|silicon|1|it will store data of given compound,Dev.kit:Arduino;SWI,TWI,UART;ISCP,USB B,pin strips, supply and aurdino mega 2560 REV3|
+|02|HC-05 Bluetooth serial Module|               |01|It is mostly used Bluetooth module in embedded projects. It is a serial Bluetooth module that uses serial communication having range less than 100m and operates at 5V (3.3V minimum). |
+|03|jumping wire|conducting material|5 to 6|Enclosure;Accessory;jump wire for solder less Bread Board |
+|04|bread board|inside made from conducting material|01|it is having near 120 point jointing pins|
