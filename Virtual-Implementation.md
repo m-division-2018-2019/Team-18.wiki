@@ -57,6 +57,7 @@
 |  7.  | Base | Acrylic sheet | Length 20 cm and breadth 18 cm | 1 |
 |  8.  | Jumping Wires | Tin plated wires | 22 AWG |  10 |
 |  9.  |  Single strand wire packet |-----| ------| 1  |
+## Flow chart
 ## 4) Notification System
 ## Circuit Diagram
 ![circ](https://user-images.githubusercontent.com/47137748/54373467-4e5f6900-46a3-11e9-9c6b-b9dfc3877c43.PNG)
