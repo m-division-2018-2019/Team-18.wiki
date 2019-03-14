@@ -78,6 +78,8 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 
 ## Circuit Diagram of the Whole System
 ![assembly](https://user-images.githubusercontent.com/47062600/54363445-f7509880-4690-11e9-9038-cbae54c9294c.PNG)
+## Flow Chart of the Entire System
+![FullFlow](https://user-images.githubusercontent.com/47137748/54380027-91740900-46b0-11e9-9fee-1927b4e1f9bf.PNG)
 ## Bill Of Materials of the Whole system
 | Sl no. | Part Name |  Material with which the part is made up of | Description about the part | Quantity required | 
 |--------|------------|-----------------------|----------------------------------|----------------------------| 
@@ -92,4 +94,3 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 |  9.  |  Single strand wire packet |-----| ------| 1  |
 |  10. | HC-05 Bluetooth Serial Module |------|-----| 1 |
 |  11. | Micro Servo - FS90R|Consists of Gear box| Power:4.8-6 V ,180 degree rotation,9 gram| 3  |     
-## Flow Chart of the Entire System
