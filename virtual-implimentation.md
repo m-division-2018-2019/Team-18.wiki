@@ -22,4 +22,7 @@
 
 #circuit diagram
 
+![Screenshot (2)](https://user-images.githubusercontent.com/47137350/54339186-17189a00-465a-11e9-9d9d-9ef8e594d041.png)
+
+
 
