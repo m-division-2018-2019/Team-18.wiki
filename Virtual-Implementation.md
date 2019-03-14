@@ -42,6 +42,14 @@
 |03|jumping wire|conducting material|5 to 6|Jump wire for solder less Bread Board |
 |04|bread board|inside made from conducting material|01|Has near 120 point jointing pins|
 |05|	Android App|	----|1|App that is connected and controls the robot through Bluetooth|
+
+## flow chart
+![Screenshot (24)](https://user-images.githubusercontent.com/47138745/54382768-ab184f00-46b6-11e9-823f-fb7048b8e9b8.png)
+
+
+
+
+
 ## 3) Movement Unit
 ### Circuit Diagram
 ![dcmotorcon](https://user-images.githubusercontent.com/47062600/54360552-1fd59400-468b-11e9-865e-455b94d07f3c.PNG)
