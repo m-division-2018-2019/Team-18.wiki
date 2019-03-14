@@ -1,11 +1,11 @@
-## picking and placing unit
+## Picking and Placing unit
 
-# circuit diagram
+# Circuit diagram
 
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/47138745/54300089-2a881e80-45e2-11e9-84f5-ed90fb71900f.png)
 
-##  bill of materials
+##  Bill Of Materials
 |SI No |product name |materials made | quantity |description|
 |------|----------|-------------|----------|-----------|
 |01    |Arduino mega 2560|silicon |1| it will store the data of the given compound,Dev.kit: Arduino; SPI, TWI, UART; ICSP, USB B, pin strips, supply and ARDUINO MEGA 2560 REV3 |
@@ -18,10 +18,10 @@
 
 
 
- ## Receving unit
+ ## Receiving unit
 
 
- # circuit diagram
+ # Circuit diagram
 
 ![Screenshot (2)](https://user-images.githubusercontent.com/47137350/54339186-17189a00-465a-11e9-9d9d-9ef8e594d041.png)
 
@@ -35,3 +35,17 @@
 |02|HC-05 Bluetooth serial Module|               |01|It is mostly used Bluetooth module in embedded projects. It is a serial Bluetooth module that uses serial communication having range less than 100m and operates at 5V (3.3V minimum).|
 |03|jumping wire|conducting material|5 to 6|Enclosure;Accessory;jump wire for solder less Bread Board |
 |04|bread board|inside made from conducting material|01|it is having near 120 point jointing pins|
+## Movement Unit
+## Circuit Diagram
+## Bill Of Materials
+| Sl no. | Part Name |  Material with which the part is made up of | Description about the part | Quantity required | 
+|--------|------------|-----------------------|----------------------------------|----------------------------| 
+|  1.  | Wheel | Rubber and plastic |  Diameter is 5 cm and thickness is 2 cm. |  4  |
+|  2.  | DC geared motor | ---------|	12 V  |	4 |
+|  3.  | Micro controller | Arduino mega | AT2560 | 1 |
+|  4.  | 2 Channel Relay  | ---------| 5 V | 4 |
+|  5.  | Battery |--------| 12 V | 1 |
+|  6.  | Breadboard | -------| 440 points | 1 |
+|  7.  | Base | Acrylic sheet | Length 20 cm and breadth 18 cm | 1 |
+|  8.  | Jumping Wires | Tin plated wires | 22 AWG |  10 |
+|  9.  |  Single strand wire packet |-----| ------| 1  |
