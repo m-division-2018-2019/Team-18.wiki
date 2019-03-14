@@ -13,6 +13,8 @@
 |03|jumping wire| conducting metal|15 to 20|Enclosure; Accessory; Jump Wire Bundle for Solder less Bread Board |
 |04|breadboard |inside made from the conducting materials | 1 |it is having near 120 point jointing pins|
 
+##  processing chart
+
  
 
 
