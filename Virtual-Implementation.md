@@ -41,6 +41,7 @@
 |02|HC-05 Bluetooth serial Module|               |01|Serial Bluetooth module that uses serial communication having range less than 100m and operates at 5V (3.3V minimum).|
 |03|jumping wire|conducting material|5 to 6|Jump wire for solder less Bread Board |
 |04|bread board|inside made from conducting material|01|Has near 120 point jointing pins|
+|05|	Android App|	----|1|App that is connected and controls the robot through Bluetooth|
 ## 3) Movement Unit
 ### Circuit Diagram
 ![dcmotorcon](https://user-images.githubusercontent.com/47062600/54360552-1fd59400-468b-11e9-865e-455b94d07f3c.PNG)
@@ -58,11 +59,21 @@
 |  9.  |  Single strand wire packet |-----| ------| 1  |
 ## 4) Notification System
 ## Circuit Diagram
-![circ](https://user-images.githubusercontent.com/47137748/54371431-5fa67680-469f-11e9-8235-84ab4b8d2025.PNG)
+![circ](https://user-images.githubusercontent.com/47137748/54373467-4e5f6900-46a3-11e9-9c6b-b9dfc3877c43.PNG)
 ## Bill Of Materials
+Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Quantity Required|
+|---|---|---|---|---|
+1.|	Breadboard|	Conducting material|	800 Tie Points|	1|
+2.|	HC-05 Bluetooth Module|	----	|Serial Bluetooth module that uses serial communication having range less than 100m and operates at 5V (3.3V minimum) 	|1|
+3.|	Arduino Mega| --- |AT2560| 1|
+4.|	Android App|	----|	App that is connected and controls the robot through Bluetooth|	1|	
+5.|	Jumping Wires|	Conducting Material|	Jumping Wires|	4	|----|
+6.| LEDs | Diodes |Assorted LEDS |1|
+7.|Resistor| --- |330 ohms 1/6 Watts PTH|1|
 
 ## Flow Chart
-![](https://user-images.githubusercontent.com/47137748/54371385-4b627980-469f-11e9-9096-9b74b15acb1d.PNG)
+![Flowpr](https://user-images.githubusercontent.com/47137748/54373475-53241d00-46a3-11e9-9697-32d83089feed.PNG)
+
 ## Circuit Diagram of the Whole System
 ![assembly](https://user-images.githubusercontent.com/47062600/54363445-f7509880-4690-11e9-9038-cbae54c9294c.PNG)
 ## Bill Of Materials of the Whole system
