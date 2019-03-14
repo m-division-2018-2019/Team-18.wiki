@@ -37,6 +37,7 @@
 |04|bread board|inside made from conducting material|01|it is having near 120 point jointing pins|
 ## Movement Unit
 ## Circuit Diagram
+![dcmotorcon](https://user-images.githubusercontent.com/47062600/54360552-1fd59400-468b-11e9-865e-455b94d07f3c.PNG)
 ## Bill Of Materials
 | Sl no. | Part Name |  Material with which the part is made up of | Description about the part | Quantity required | 
 |--------|------------|-----------------------|----------------------------------|----------------------------| 
