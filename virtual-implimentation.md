@@ -5,7 +5,7 @@
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/47138745/54300089-2a881e80-45e2-11e9-84f5-ed90fb71900f.png)
 
-# bill of materials
+##  bill of materials
 |SI No |product name |materials made | quantity |description|
 |------|----------|-------------|----------|-----------|
 |01    |Arduino mega 2560|silicon |1| it will store the data of the given compound,Dev.kit: Arduino; SPI, TWI, UART; ICSP, USB B, pin strips, supply and ARDUINO MEGA 2560 REV3 |
@@ -18,15 +18,15 @@
 
 
 
-##Receving unit
+ ## Receving unit
 
 
-#circuit diagram
+ # circuit diagram
 
 ![Screenshot (2)](https://user-images.githubusercontent.com/47137350/54339186-17189a00-465a-11e9-9d9d-9ef8e594d041.png)
 
 
-#Bill of materials
+## Bill of materials
 
 
 |SI no  |product name |material made |quantity |description|
