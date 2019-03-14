@@ -58,6 +58,7 @@
 |  8.  | Jumping Wires | Tin plated wires | 22 AWG |  10 |
 |  9.  |  Single strand wire packet |-----| ------| 1  |
 ## Flow chart
+![Flowchart](https://user-images.githubusercontent.com/47062600/54375590-55887600-46a7-11e9-9583-e7ab6be95303.PNG)
 ## 4) Notification System
 ## Circuit Diagram
 ![circ](https://user-images.githubusercontent.com/47137748/54373467-4e5f6900-46a3-11e9-9c6b-b9dfc3877c43.PNG)
