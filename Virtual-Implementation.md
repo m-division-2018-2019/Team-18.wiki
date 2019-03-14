@@ -15,8 +15,6 @@
 
 ## Flow chart
 
-![Screenshot (18)](https://user-images.githubusercontent.com/47138745/54367859-20752700-4699-11e9-9d25-2e82e3e7240b.png)
-
  
 
 
