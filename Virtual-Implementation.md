@@ -50,3 +50,4 @@
 |  7.  | Base | Acrylic sheet | Length 20 cm and breadth 18 cm | 1 |
 |  8.  | Jumping Wires | Tin plated wires | 22 AWG |  10 |
 |  9.  |  Single strand wire packet |-----| ------| 1  |
+# Circuit Diagram of the entire system
