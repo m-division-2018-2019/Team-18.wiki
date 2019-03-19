@@ -101,4 +101,5 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 |  8.  | Jumping Wires | Tin plated wires | 22 AWG |  20 |
 |  9.  |  Single strand wire packet |-----| ------| 1  |
 |  10. | HC-05 Bluetooth Serial Module |------|-----| 1 |
-|  11. | Micro Servo - FS90R|Consists of Gear box| Power:4.8-6 V ,180 degree rotation,9 gram| 3  |     
+|  11. | Micro Servo - FS90R|Consists of Gear box| Power:4.8-6 V ,180 degree rotation,9 gram| 3  |  
+
