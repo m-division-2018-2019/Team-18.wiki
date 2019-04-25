@@ -1,9 +1,11 @@
 ### Subsystem: Movement Unit
 ### Built subsystem photo
 ![Screenshot (54)](https://user-images.githubusercontent.com/47138745/56755154-7666df80-67ac-11e9-887b-5ce1521092e5.png)
-Program
-`
-void setup()
+
+
+### Program
+    `
+     void setup()
  {
 
     pinMode(7,OUTPUT);
@@ -14,9 +16,9 @@ void setup()
     pinMode(12,OUTPUT);
     pinMode(5,OUTPUT);
     pinMode(6,OUTPUT);
-}
+ }
    void loop()
-{
+  {
 
     char data;
     data=Serial.read();
@@ -86,7 +88,7 @@ void setup()
     digitalWrite(10,LOW);
    
     }
-}
+  }
 '
 ### Functionality test report:
 The bot follows gesture command(forward,backward,right,left,stop) via Bluetooth module.
