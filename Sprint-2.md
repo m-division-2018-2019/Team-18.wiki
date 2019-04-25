@@ -1,5 +1,6 @@
 ### Subsystem : Picking and placing unit
 ### Built subsystem photo
+![Screenshot (53)](https://user-images.githubusercontent.com/47138745/56755021-2556eb80-67ac-11e9-991e-e7efc223c0be.png)
 
 
 
