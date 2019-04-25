@@ -1,3 +1,5 @@
+### Subsystem: Movement Unit
+
 Program
 `
 void setup()
@@ -85,3 +87,5 @@ void setup()
     }
 }
 '
+### Functionality test report:
+The bot follows gesture command(forward,backward,right,left,stop) via Bluetooth module.
