@@ -16,3 +16,11 @@ sprint 1
 
 
 ![Screenshot (54)](https://user-images.githubusercontent.com/47138745/56755154-7666df80-67ac-11e9-887b-5ce1521092e5.png)
+
+
+
+
+
+gesture control 
+ ![Screenshot (55)](https://user-images.githubusercontent.com/47138745/56755313-e07f8480-67ac-11e9-92b5-7b25cef52a63.png)
+
