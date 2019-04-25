@@ -2,6 +2,7 @@
 ### Built subsystem photo
 ![Screenshot (53)](https://user-images.githubusercontent.com/47138745/56755021-2556eb80-67ac-11e9-991e-e7efc223c0be.png)
 
+![Screenshot (55)](https://user-images.githubusercontent.com/47138745/56755313-e07f8480-67ac-11e9-92b5-7b25cef52a63.png)
 
 
 ### Program
@@ -80,3 +81,6 @@
       S3.write (pos3);
      }
   }` 
+
+### Functionality test report:
+Gripper picks and places a sponge box with help of gesture controlled via bluetooth module. 
