@@ -1,4 +1,5 @@
-### Subsystem : Picking and placing unit
+### Subsystem : Picking and Placing unit
+### Fabrication plan : 
 ### Built subsystem photo
 ![Screenshot (53)](https://user-images.githubusercontent.com/47138745/56755021-2556eb80-67ac-11e9-991e-e7efc223c0be.png)
 
@@ -6,7 +7,6 @@
 
 
 ### Program
- `
     #include<Servo.h>
 
     Servo S1,S2,S3;
@@ -80,7 +80,7 @@
       pos3=pos3-30;
       S3.write (pos3);
      }
-  }` 
+  }
 
 ### Functionality test report:
-Gripper picks and places a sponge box with help of gesture controlled via bluetooth module. 
+Gripper picks and places a sponge box with help of gesture controlled via Bluetooth module and RC controller app.
