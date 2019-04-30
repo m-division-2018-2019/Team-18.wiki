@@ -4,10 +4,9 @@
 
 
 ### Program
-    `
-     void setup()
- {
-
+      
+    void setup()
+    {
     pinMode(7,OUTPUT);
     pinMode(8,OUTPUT);
     pinMode(9,OUTPUT);
@@ -16,17 +15,16 @@
     pinMode(12,OUTPUT);
     pinMode(5,OUTPUT);
     pinMode(6,OUTPUT);
- }
-   void loop()
-  {
-
+    }
+      void loop()
+    {
     char data;
     data=Serial.read();
     Serial.println(data);
 
 
     if(data=='B')
-    {
+     {
 
     digitalWrite(7,HIGH);
     digitalWrite(8,LOW);
@@ -88,7 +86,5 @@
     digitalWrite(10,LOW);
    
     }
-  }
-'
 ### Functionality test report:
 The bot follows gesture command(forward,backward,right,left,stop) via Bluetooth module.
