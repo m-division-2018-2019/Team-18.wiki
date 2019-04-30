@@ -1,5 +1,5 @@
 ### Subsystem : Picking and Placing unit
-### Fabrication plan : 
+### Fabrication plan : Assemble all the links which is made up of acrylic sheet and joined with washers,screws and nuts.
 ### Built subsystem photo
 ![Screenshot (53)](https://user-images.githubusercontent.com/47138745/56755021-2556eb80-67ac-11e9-991e-e7efc223c0be.png)
 
@@ -7,16 +7,15 @@
 
 
 ### Program
-    #include<Servo.h>
 
+    #include<Servo.h>
     Servo S1,S2,S3;
     int pos1=0;
     int pos2=0;
     int pos3=0;
 
     void setup()
-  {
-
+    {
     S2.attach(3);
     S1.attach(2);
     S3.attach(4);
@@ -24,10 +23,10 @@
     S2.write(pos2);
     S3.write(pos3);
     Serial.begin(9600);
-   }
+    }
 
      void loop()
-   {
+    {
 
     char data;
     data=Serial.read();
@@ -80,7 +79,6 @@
       pos3=pos3-30;
       S3.write (pos3);
      }
-  }
 
 ### Functionality test report:
-Gripper picks and places a sponge box with help of gesture controlled via Bluetooth module and RC controller app.
+Gripper picks and places a box with help of gesture controlled via Bluetooth module and RC controller app.
