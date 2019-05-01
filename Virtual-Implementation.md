@@ -15,6 +15,7 @@
 |03|jumping wire| conducting metal|15 to 20|Jump Wire Bundle for Solder less Bread Board |
 |04|breadboard |Made from the conducting materials | 1 | Has 120 point jointing pins|
 |05|Links|Acrylic| 1 |Sheet of 25cm x 25 cm|
+|06| Metal Gear Servo -MG995|Consists of metal gears,double ball bearings,core-less motor|Power:4.8-7.2 V,55 gram|1|
 
 ### Flow chart
 
@@ -101,5 +102,5 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 |  8.  | Jumping Wires | Tin plated wires | 22 AWG |  20 |
 |  9.  |  Single strand wire packet |-----| ------| 1  |
 |  10. | HC-05 Bluetooth Serial Module |------|-----| 1 |
-|  11. | Micro Servo - FS90R|Consists of Gear box| Power:4.8-6 V ,180 degree rotation,9 gram| 3  |  
-
+|  11. | Micro Servo - FS90R|Consists of Gear box| Power:4.8-6 V ,180 degree rotation,9 gram| 2 |  
+|  12. | Metal Gear Servo -MG995|Consists of metal gears,double ball bearings,core-less motor|Power:4.8-7.2 V,55 gram|1|
