@@ -1,6 +1,6 @@
 # ****Virtual Implementation of System and Sub-systems****
 
-## 1) Picking and Placing unit
+## 1) Picking and Placing the unit
 
 ### Circuit diagram
 
@@ -10,9 +10,9 @@
 ### Bill Of Materials
 |S.l. No |Part Name| Material with which the part is made up of  | Quantity required |Description about the part|
 |------|----------|-------------|----------|-----------|
-|01    |Arduino mega 2560|silicon |1| It stores the data of the given compound,Dev.kit: Arduino; SPI, TWI, UART; ICSP, USB B, pin strips, supply and ARDUINO MEGA 2560 REV3 |
-|02| Micro Servo - FS90R| gears and motor        | 3|Servo Motors DC Motor 6VDC 0.12A 20.86oz.in 1Shaft,continuous Rotation Micro Servo Fs90r  ,SERVOMOTOR 130 RPM 5V DC |
-|03|jumping wire| conducting metal|15 to 20|Jump Wire Bundle for Solder less Bread Board |
+|01    |Arduino mega 2560|silicon |1| It stores the data of the given compound,  Arduino; SPI, TWI, UART; ICSP, USB B, pin strips, supply and ARDUINO MEGA 2560 REV3 |
+|02| Micro Servo - FS90R| gears and motor        | 3|Servo Motors DC Motor 6VDC 0.12A 20.86oz.in 1Shaft, continuous Rotation Micro Servo Fs90r, SERVOMOTOR 130 RPM 5V DC |
+|03|jumping wire| conducting metal|15 to 20|Jump Wire Bundle for Solderless Bread Board |
 |04|breadboard |Made from the conducting materials | 1 | Has 120 point jointing pins|
 |05|Links|Acrylic| 1 |Sheet of 25cm x 25 cm|
 |06| Metal Gear Servo -MG995|Consists of metal gears,double ball bearings,core-less motor|Power:4.8-7.2 V,55 gram|1|
@@ -38,9 +38,9 @@
 
 |SI no  |Part Name | Material with which the part is made up of  |Quantity required |Description about the part|
 |-------|----------|------------|----------|-----------|
-|01     |Ardunio mega 2560|silicon|1|it will store data of given compound,Dev.kit:Arduino;SWI,TWI,UART;ISCP,USB B,pin strips, supply and aurdino mega 2560 REV3|
-|02|HC-05 Bluetooth serial Module|               |01|Serial Bluetooth module that uses serial communication having range less than 100m and operates at 5V (3.3V minimum).|
-|03|jumping wire|conducting material|5 to 6|Jump wire for solder less Bread Board |
+|01     |Ardunio mega 2560|silicon|1|it will store data of given compound,Dev.kit:Arduino;SWI,TWI,UART;ISCP,USB B, pin strips, supply and aurdino mega 2560 REV3|
+|02|HC-05 Bluetooth serial Module|               |01|Serial Bluetooth module that uses serial communication having a range less than 100m and operates at 5V (3.3V minimum).|
+|03|jumping wire|conducting material|5 to 6|Jump wire for solderless Bread Board |
 |04|bread board|inside made from conducting material|01|Has near 120 point jointing pins|
 |05|	Android App|	----|1|App that is connected and controls the robot through Bluetooth|
 
@@ -59,7 +59,7 @@
 |--------|------------|-----------------------|----------------------------------|----------------------------| 
 |  1.  | Wheel | Rubber and plastic |  Diameter is 5 cm and thickness is 2 cm. |  4  |
 |  2.  | DC geared motor | ---------|	12 V  |	4 |
-|  3.  | Micro controller | Arduino mega | AT2560 | 1 |
+|  3.  | Microcontroller | Arduino mega | AT2560 | 1 |
 |  4.  | 2 Channel Relay  | ---------| 5 V | 4 |
 |  5.  | Battery |--------| 12 V | 1 |
 |  6.  | Breadboard | -------| 440 points | 1 |
@@ -75,11 +75,11 @@
 Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Quantity Required|
 |---|---|---|---|---|
 1.|	Breadboard|	Conducting material|	800 Tie Points|	1|
-2.|	HC-05 Bluetooth Module|	----	|Serial Bluetooth module that uses serial communication having range less than 100m and operates at 5V (3.3V minimum) 	|1|
+2.|	HC-05 Bluetooth Module|	----	|Serial Bluetooth module that uses serial communication having a range less than 100m and operates at 5V (3.3V minimum) 	|1|
 3.|	Arduino Mega| --- |AT2560| 1|
 4.|	Android App|	----|	App that is connected and controls the robot through Bluetooth|	1|	
 5.|	Jumping Wires|	Conducting Material|	Jumping Wires|	4	|----|
-6.| LEDs | Diodes |Assorted LEDS |1|
+6.| LEDs | Diodes |Assorted LEDs |1|
 7.|Resistor| --- |330 ohms 1/6 Watts PTH|1|
 
 ## Flow Chart
@@ -94,7 +94,7 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 |--------|------------|-----------------------|----------------------------------|----------------------------| 
 |  1.  | Wheel | Rubber and plastic |  Diameter is 5 cm and thickness is 2 cm. |  4  |
 |  2.  | DC geared motor | ---------|	12 V  |	4 |
-|  3.  | Micro controller | Arduino mega | AT2560 | 1 |
+|  3.  | Microcontroller | Arduino mega | AT2560 | 1 |
 |  4.  | 2 Channel Relay  | ---------| 5 V | 4 |
 |  5.  | Battery |--------| 12 V | 1 |
 |  6.  | Breadboard | -------| 440 points | 1 |
@@ -104,3 +104,8 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 |  10. | HC-05 Bluetooth Serial Module |------|-----| 1 |
 |  11. | Micro Servo - FS90R|Consists of Gear box| Power:4.8-6 V ,180 degree rotation,9 gram| 2 |  
 |  12. | Metal Gear Servo -MG995|Consists of metal gears,double ball bearings,core-less motor|Power:4.8-7.2 V,55 gram|1|
+
+
+sprint1
+![Screenshot (13)](https://user-images.githubusercontent.com/47138745/57231049-5ac6c900-7037-11e9-9d88-e8ee6978a73b.png)
+
