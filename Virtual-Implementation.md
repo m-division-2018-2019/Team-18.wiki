@@ -106,6 +106,4 @@ Sl. no.	|Part Name	|Material with which it is made of|	Description about part|	Q
 |  12. | Metal Gear Servo -MG995|Consists of metal gears,double ball bearings,core-less motor|Power:4.8-7.2 V,55 gram|1|
 
 
-sprint1
-![Screenshot (13)](https://user-images.githubusercontent.com/47138745/57231049-5ac6c900-7037-11e9-9d88-e8ee6978a73b.png)
 
