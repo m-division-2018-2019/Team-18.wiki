@@ -1,5 +1,5 @@
 # Problem Definition
-Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1ft. The weight of the objects to be picked up should be under 500 grams.It should pick up object quickly with precision and also place them at desired location, and it should notify the user when it is crossing the operational range.
+Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1ft. The weight of the objects to be picked up should be less than 10 grams.It should pick up object quickly with precision and also place them at desired location.
 # Black Box
 ![black box](https://user-images.githubusercontent.com/47062600/53005091-81259100-3458-11e9-92ad-01002210cbe1.PNG)
 # Functional Tree
