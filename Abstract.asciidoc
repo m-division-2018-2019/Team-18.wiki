@@ -1,2 +1,0 @@
-     In the course of 'Engineering Exploration' , our team had a 'Gesture Based Robotics' as our Problem Statement. So we designed a system which picks and places objects based on User's Gestures,and responds quickly.It has command range(operational range) of about 10 meters. It is light weight and total cost of building it didn't exceed Rs.5000/-, and its height is under 1ft. The weight of the objects picked up should be under 10 grams.It should picks up object quickly with precision and also place them at desired location.
-     
