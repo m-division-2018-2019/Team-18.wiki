@@ -1,10 +1,16 @@
-### Subsystem : Picking and Placing Unit
+### Subsystem: Picking and Placing Unit
 ### Fabrication plan :
-* Assemble all the links which is made up of acrylic sheet and joined with washers,screws and nuts.
+* Assemble all the links which are made up of acrylic sheet and joined with washers, screws and nuts.
 ### Built subsystem photo
 ![Screenshot (53)](https://user-images.githubusercontent.com/47138745/56755021-2556eb80-67ac-11e9-991e-e7efc223c0be.png)
 
 ![Screenshot (55)](https://user-images.githubusercontent.com/47138745/56755313-e07f8480-67ac-11e9-92b5-7b25cef52a63.png)
+
+
+3D model
+![Screenshot (13)](https://user-images.githubusercontent.com/47138745/57231049-5ac6c900-7037-11e9-9d88-e8ee6978a73b.png)
+
+
 
 
 ### Program
