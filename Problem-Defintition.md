@@ -64,10 +64,10 @@ Client: KLETECH
 * It should be able to switch from one speed to another.
 
 ## Problem definition version 1.1
-The gesture based Bot with high speed and quick ability to pick up objects,Having vast range of control about 10 meters, with good braking technique,having assorted gesture controls,and it must be cost effective.
+Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters.
 
 ## Problem definition version 1.2
-The gesture based  Bot with high speed and quick ability to pick up objects, with Good braking technique,having Assorted gesture controls,and it must be cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be less than 10 grams.
+Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1 ft. The weight of the objects to be picked up should be less than 10 grams.
 
 ## Problem definition version 1.3
-The gesture based Bot with high speed and quick ability to pick up objects,Having vast range of control about 25 meters, with Good braking technique,Having Assorted gesture controls,and it must be Cost effective.It costs around 5000 rupees,height should be under 1 feet,weight must be below 2 kg,weight of the objects to be picked up should be less than 10 grams.The robot should sense and follow  gesture instructions of the smartphone simultaneously,pick up small object quickly with precision,should place a object at desired location.
+Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1 ft. The weight of the objects to be picked up should be less than 10 grams.It should pick up object quickly with precision and also place them at desired location.
