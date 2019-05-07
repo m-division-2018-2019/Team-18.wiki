@@ -1,7 +1,7 @@
 # Problem Definition
 Designers: Team 18:
 
-Spoorti Hebbar,Soujanya V,Darshan K and Shreyas Vali.
+Darshan K and Shreyas Vali, Spoorti Hebbar, Soujanya V.
 
 Client: KLETECH
 
@@ -10,7 +10,7 @@ Client: KLETECH
 |What type of device do you want?|
 |Where does the device come to use?|
 |How many control inputs(gestures) do you want?|
-|What should be the control range the arm?|  Establish client's objectives    | 
+|What should be the control range the arm?|  Establish the client's objectives    | 
 |Would you like to spend generously on the Racer Bot? |
 |Do you want variable speed?|
 |                                |
@@ -21,16 +21,16 @@ Client: KLETECH
 |  |
 |Which movement should it mimic?|Establish Functions|
 |What objects does it usually pick up?|
-|Will it also be used to dispense objects?|
+|Will it also is used to dispense objects?|
 |Will it be continuously used to pick objects one after other?|
-|Do you want a alert when user goes out of range?|
+|Do you want an alert when the user goes out of range?|
 ##  List of Design Objectives for the Hand Gesture Controlled Robotic Arm
 #####
 |Sl no.| Objectives|
 |------|-----------|
 |   1.|Its control range should be large around 10 meters|
 |   2.|It should be a Bot with various speed.|
-|   3.|It should be cost effective.|
+|   3.|It should be cost-effective.|
 |   4.|It should have good braking technique.|
 |   5.|It should be able to sense about 6 gesture controls.|
 
@@ -45,7 +45,7 @@ Client: KLETECH
 
 ## Ranking of objectives in decreasing order of importance:
 * Bot with high speed and quick ability to pick up objects.
-* Having vast range of control about 10 meters.
+* Having a vast range of control about 10 meters.
 * Good braking technique.
 * Having Assorted gesture controls.
 * Must be Cost effective.
@@ -57,17 +57,17 @@ Client: KLETECH
 * The weight of the objects to be picked must be less than 10 grams.
 
 ## List of Functions:
-* The robot should sense and follow  gesture instructions of the smartphone simultaneously.
+* The robot should sense and follow gesture instructions of the smartphone simultaneously.
 * It should pick up cubes very quickly and precisely.
-* It should also place objects at a desired location.
+* It should also place objects at the desired location.
 * It should notify when the user is about to go out of range.
 * It should be able to switch from one speed to another.
 
 ## Problem definition version 1.1
-Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters.
+Design a system which should be able to pick and place objects based on User's Gestures, and should be able to respond quickly. It must have a commanding range(operational range) of about 10 meters.
 
 ## Problem definition version 1.2
-Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1 ft. The weight of the objects to be picked up should be less than 10 grams.
+Design a system which should be able to pick and place objects based on User's Gestures, and should be able to respond quickly. It must have a commanding range(operational range) of about 10 meters. It should be lightweight and cost must not exceed Rs.5000/-, and height should be under 1 ft. The weight of the objects to be picked up should be less than 10 grams.
 
 ## Problem definition version 1.3
-Design a system which should be able to pick and place objects based on User's Gestures,and should be able to respond quickly.It must have command range(operational range) of about 10 meters. It should be light weight and cost must not exceed Rs.5000/-, and height should be under 1 ft. The weight of the objects to be picked up should be less than 10 grams.It should pick up object quickly with precision and also place them at desired location.
+Design a system which should be able to pick and place objects based on User's Gestures, and should be able to respond quickly. It must have a commanding range(operational range) of about 10 meters. It should be lightweight and cost must not exceed Rs.5000/-, and height should be under 1 ft. The weight of the objects to be picked up should be less than 10 grams. It should pick up object quickly with precision and also place them at the desired location.
