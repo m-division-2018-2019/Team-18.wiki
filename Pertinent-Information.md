@@ -36,17 +36,15 @@ https://www.youtube.com/watch?v=Q1O_wVTt_VM
 4.
 [2]Components and sub-components needed for the gesture controlled robotic arm are:
 ### 
-* Arduino Uno
-* 1000 µF capacitor(4 pieces)
-* 100 nF capacitor(4 pieces)
-* Servo motor(SG 90-four pieces)
-* 10K pot-Variable resistor(4 pieces)
-* Power supply(5V)
-### Arduino Uno
-![](https://tse3.mm.bing.net/th?id=OIP.hDrkJdgn0i-VU5GBjVh9NQHaFK&pid=15.1&P=0&w=219&h=154)
+* Arduino Mega
+* Servo motor(SG 90-three pieces)
+* Power supply(5V,12V)
+* Metal gear servo-MG995
+### Arduino Mega 2560
+![](https://cdn-reichelt.de/bilder/web/xxl_ws/B300/ARDUINO_MEGA_A03.png)
                                             fig 2
 #####
-Arduino Uno is micro-controller board based on the ATmega328P. It has 14 digital input or output pins(of which six can be used as PWM outputs),six analogue inputs, 16 MHz quartz crystal ,a USB connection,a power jack,an ICSP header and a reset button. Arduino Uno can be programmed with the Arduino Software(IDE).[3]
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller , simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.[3]
 ### 1000 µF Capacitor
 ![](https://tse4.mm.bing.net/th?id=OIP.yf7Sm5hvMgCxEbjTmu5G2gAAAA&pid=15.1&P=0&w=206&h=168)
                                  fig 3
@@ -87,7 +85,7 @@ References:
 #####
 [1]http://ripublication.com/aeee/80_pp%20%20%20%20601-606.pdf                              
 [2]https://circuitdigest.com/microcontroller-projects/diy-arduino-robotic-arm-tutorial                 
-[3]https://electronicsforu.com/tag/arduino-uno-projects               
+[3]https://store.arduino.cc/usa/mega-2560-r3              
 [4]https://whatis.techtarget.com/definition/capacitor-capacitance             
 [5]https://www.electronicshub.org/servo-motors/         
 [6]https://www.electronics-notes.com/articles/electronic_components/resistors/variable-resistors-potentiometers.php
