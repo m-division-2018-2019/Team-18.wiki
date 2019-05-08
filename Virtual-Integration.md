@@ -19,3 +19,137 @@
 |  12. | Metal Gear Servo -MG995|Consists of metal gears,double ball bearings,core-less motor|Power:4.8-7.2 V,55 gram|1|
 ## Image of assembly of entire system
 ![IMG-20190504-WA0003](https://user-images.githubusercontent.com/47062600/57349736-d3816e80-7178-11e9-9667-c898ecab5256.jpg)
+## Program
+`#include<Servo.h>
+Servo S1,S2,S3;
+int pos1=0;
+int pos2=0;
+int pos3=0;
+void setup()
+{
+  pinMode(7,OUTPUT);
+  pinMode(8,OUTPUT);
+  pinMode(9,OUTPUT);
+  pinMode(10,OUTPUT);
+  pinMode(11,OUTPUT);
+  pinMode(12,OUTPUT);
+  pinMode(5,OUTPUT);
+  pinMode(6,OUTPUT);
+  S2.attach(3);
+  S1.attach(2);
+  S3.attach(4);
+  S1.write(pos1);
+  S2.write(pos2);
+  S3.write(pos3);
+  Serial.begin(9600);
+}
+void loop()
+{
+  char data;
+
+  data=Serial.read();
+  Serial.println(data);
+
+  if(data=='B')
+    {
+    digitalWrite(7,HIGH);
+    digitalWrite(8,LOW);
+    digitalWrite(11,HIGH);
+    digitalWrite(12,LOW);
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+    digitalWrite(9,HIGH);
+    digitalWrite(10,LOW);
+    
+    }
+    else if(data=='S')
+    {
+    digitalWrite(7,LOW);
+    digitalWrite(8,LOW);
+    digitalWrite(11,LOW);
+    digitalWrite(12,LOW);
+    digitalWrite(5,LOW);
+    digitalWrite(6,LOW);
+    digitalWrite(9,LOW);
+    digitalWrite(10,LOW);
+  
+    }
+    else if(data=='F')
+    {
+    digitalWrite(7,LOW);
+    digitalWrite(8,HIGH);
+    digitalWrite(11,LOW);
+    digitalWrite(12,HIGH);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    digitalWrite(9,LOW);
+    digitalWrite(10,HIGH);
+    
+    }
+
+    else if(data=='R')
+    {
+    digitalWrite(7,LOW);
+    digitalWrite(8,HIGH);
+    digitalWrite(11,LOW);
+    digitalWrite(12,LOW);
+    digitalWrite(5,LOW);
+    digitalWrite(6,LOW);
+    digitalWrite(9,LOW);
+    digitalWrite(10,HIGH);
+
+    
+    }
+    else if(data=='L')
+    {
+    digitalWrite(7,LOW);
+    digitalWrite(8,LOW);
+    digitalWrite(11,LOW);
+    digitalWrite(12,HIGH);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    digitalWrite(9,LOW);
+    digitalWrite(10,LOW);
+   
+    }
+    if(data=='G')
+  {
+    pos1=pos1+10;
+    S1.write (pos1);
+  }
+  else if(data=='I')
+  {
+    pos1=pos1-10; 
+    S1.write (pos1);
+  }
+  else if(data=='W')
+  {
+    pos2=pos2+30; // 20 degree moves
+    S2.write (pos2);
+  }
+  else if(data=='w')
+  {
+     pos2=pos2+30; // 20 degree moves
+    S2.write (pos2);
+  }
+  else if(data=='H')
+  {
+    pos3=pos3+30;
+    S3.write (pos3);
+  }
+  else if(data=='J')
+  {
+    pos3=pos3-30;
+    S3.write (pos3);
+  }
+  else if(data=='U')
+  {
+    pos2=pos2-30; // 20 degree moves
+    S2.write (pos2);
+  }
+   else if(data=='u')
+   {
+    pos2=pos2-30; // 20 degree moves
+    S2.write (pos2);
+   }
+}`
