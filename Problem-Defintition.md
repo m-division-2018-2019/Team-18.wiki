@@ -60,8 +60,6 @@ Client: KLETECH
 * The robot should sense and follow gesture instructions of the smartphone simultaneously.
 * It should pick up cubes very quickly and precisely.
 * It should also place objects at the desired location.
-* It should notify when the user is about to go out of range.
-* It should be able to switch from one speed to another.
 
 ## Problem definition version 1.1
 Design a system which should be able to pick and place objects based on User's Gestures, and should be able to respond quickly. It must have a commanding range(operational range) of about 10 meters.
