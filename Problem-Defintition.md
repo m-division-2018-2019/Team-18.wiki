@@ -28,19 +28,18 @@ Client: KLETECH
 #####
 |Sl no.| Objectives|
 |------|-----------|
-|   1.|Its control range should be large around 10 meters|
-|   2.|It should be a Bot with various speed.|
-|   3.|It should be cost-effective.|
-|   4.|It should have good braking technique.|
-|   5.|It should be able to sense about 6 gesture controls.|
+|   1.|Its control range should be large around 10 meters||
+|   2.|It should be cost-effective.|
+|   3.|It should have good braking technique.|
+|   4.|It should be able to sense about 6 gesture controls.|
 
 ## Prioritizing Objectives for the Robotic Arm
-|Objectives|Vast Control Range|Brakes|Cost Effectiveness|Speed Variance|Assorted Gesture Inputs|Score|
+|Objectives|Vast Control Range|Brakes|Cost Effectiveness|Speed|Assorted Gesture Inputs|Score|
 |---|---|--|--|--|--|--|
 |Vast Control Range|***|1|0|1|1|3|
 |Brakes|0|***|1|0|1|2|
 |Cost effectiveness|0|0|***|0|0|0|
-|Speed Variance|1|1|1|***|1|4|
+|Speed|1|1|1|***|1|4|
 |Assorted Gesture Inputs|0|0|1|0|***|1|
 
 ## Ranking of objectives in decreasing order of importance:
